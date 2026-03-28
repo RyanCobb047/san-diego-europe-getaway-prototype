@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Methodology | San Diego Europe Desk</title>
+    <meta
+      name="description"
+      content="Understand the data freshness, route coverage, and recommendation logic used in the San Diego Europe Desk prototype."
+    >
+    <link rel="stylesheet" href="./styles/main.css">
+  </head>
+  <body data-page="methodology">
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="masthead-rule"></div>
+        <div class="masthead">
+          <a class="brandmark" href="./index.html">
+            <span class="brandmark__small">Weekend Europe desk</span>
+            <span class="brandmark__large">San Diego Europe Desk</span>
+          </a>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="./deals.html">Deals</a>
+            <a href="./methodology.html" aria-current="page">Methodology</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-intro">
+          <div>
+            <p class="section-label">Trust section</p>
+            <h1>What this prototype knows, what it does not know, and why the labels stay modest.</h1>
+          </div>
+          <p class="page-intro__note" id="methodology-freshness"></p>
+        </section>
+
+        <section class="trust-layout">
+          <article class="trust-card trust-card--wide">
+            <p class="section-label">Coverage</p>
+            <h2>Curated route sample, not a full Europe fare engine.</h2>
+            <p id="coverage-summary"></p>
+            <div class="chip-row" id="supported-destinations"></div>
+          </article>
+
+          <article class="trust-card" id="labels">
+            <p class="section-label">Recommendation labels</p>
+            <h2>The rule set</h2>
+            <ol class="number-list">
+              <li><strong>Book Now:</strong> the fare sits well below its recent route baseline and nearby dates or airports do not beat it by much.</li>
+              <li><strong>Good Deal:</strong> the fare is still attractively discounted, but a nearby airport or date window may save more.</li>
+              <li><strong>Watch:</strong> the current fare is usable, yet the comparison set shows a meaningfully softer nearby option or weaker discount.</li>
+            </ol>
+          </article>
+
+          <article class="trust-card">
+            <p class="section-label">Freshness</p>
+            <h2>Timestamped demo data, carried honestly.</h2>
+            <p>
+              This MVP ships with a seeded March 27, 2026 fare snapshot so the interface can be evaluated
+              without pretending that it is polling every airline live. The timestamp appears throughout the product.
+            </p>
+          </article>
+
+          <article class="trust-card">
+            <p class="section-label">Nearby airport comparison</p>
+            <h2>SAN is primary. LAX is the only nearby comparison in scope.</h2>
+            <p>
+              The goal is to answer a practical question for San Diego travelers: is the drive north worth the
+              savings? Expanding to more airports would add noise before the product promise is proven.
+            </p>
+          </article>
+
+          <article class="trust-card trust-card--wide" id="source-checklist">
+            <p class="section-label">What not to infer</p>
+            <h2>Important limits</h2>
+            <ul class="note-list">
+              <li>No claim of full airline, OTA, or Europe-wide coverage.</li>
+              <li>No guarantee that the same fare is still bookable when you check it later.</li>
+              <li>No predictive promise that a fare will rise or fall on schedule.</li>
+              <li>No booking flow, notifications, or account tools in this MVP.</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Trust comes from honest scope, visible freshness, and restrained language.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="./js/methodology.js"></script>
+  </body>
+</html>
