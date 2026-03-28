@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deals | San Diego Europe Desk</title>
+    <meta
+      name="description"
+      content="Browse editorial fare opportunities from San Diego to Europe with budget, month, trip length, and airport comparison filters."
+    >
+    <link rel="stylesheet" href="./styles/main.css">
+  </head>
+  <body data-page="deals">
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="masthead-rule"></div>
+        <div class="masthead">
+          <a class="brandmark" href="./index.html">
+            <span class="brandmark__small">Weekend Europe desk</span>
+            <span class="brandmark__large">San Diego Europe Desk</span>
+          </a>
+          <nav class="site-nav" aria-label="Primary">
+            <a href="./deals.html" aria-current="page">Deals</a>
+            <a href="./methodology.html">Methodology</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-intro">
+          <div>
+            <p class="section-label">Discovery board</p>
+            <h1>Compare the current route set without pretending it covers every option.</h1>
+          </div>
+          <p class="page-intro__note" id="deals-freshness"></p>
+        </section>
+
+        <section class="filter-panel">
+          <form id="deals-form" class="filter-grid">
+            <label class="filter-field" for="airport-select">
+              <span>Departure airport</span>
+              <select id="airport-select" name="airport">
+                <option value="SAN">SAN only</option>
+                <option value="LAX">LAX only</option>
+                <option value="BEST">Best of SAN + LAX</option>
+              </select>
+            </label>
+
+            <label class="filter-field filter-field--budget" for="budget-range">
+              <span>Max budget</span>
+              <input id="budget-range" name="budget" type="range" min="450" max="750" step="25" value="750">
+              <output id="budget-output" for="budget-range">USD 750</output>
+            </label>
+
+            <label class="filter-field" for="period-select">
+              <span>Month or season</span>
+              <select id="period-select" name="period"></select>
+            </label>
+
+            <label class="filter-field" for="trip-select">
+              <span>Trip length</span>
+              <select id="trip-select" name="trip"></select>
+            </label>
+
+            <label class="filter-field" for="sort-select">
+              <span>Sort</span>
+              <select id="sort-select" name="sort"></select>
+            </label>
+
+            <button class="button button--secondary filter-reset" id="reset-filters" type="button">Reset</button>
+          </form>
+        </section>
+
+        <section class="results-headline">
+          <div>
+            <p class="section-label">Current board</p>
+            <h2 id="result-count"></h2>
+          </div>
+          <div class="applied-filters" id="applied-filters"></div>
+        </section>
+
+        <section class="results-grid" id="results-grid" aria-live="polite"></section>
+
+        <section class="empty-state hidden" id="empty-state">
+          <p class="section-label">No match</p>
+          <h2>The current sample does not have a route that tight.</h2>
+          <p>
+            Try raising the budget, switching from SAN to Best of SAN + LAX, or widening the month window.
+          </p>
+          <button class="button button--primary" id="empty-reset" type="button">Clear filters</button>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Use the board as a credible first pass, then re-check the fare before you book.</p>
+      </footer>
+    </div>
+
+    <script type="module" src="./js/deals.js"></script>
+  </body>
+</html>

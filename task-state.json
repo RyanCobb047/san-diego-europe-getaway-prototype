@@ -1,0 +1,121 @@
+{
+  "project": "san-diego-europe-getaway-prototype",
+  "last_updated": "2026-03-27",
+  "items": [
+    {
+      "id": "M1-T1",
+      "milestone": "M1",
+      "description": "Write product spec and initial contract for San Diego → Europe getaway prototype",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "artifact review",
+      "notes": "Planning artifacts drafted by planner worker."
+    },
+    {
+      "id": "M1-T2",
+      "milestone": "M1",
+      "description": "Define editorial design direction, user promise, and anti-patterns for the MVP",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "artifact review",
+      "notes": "Included in project-spec and contract."
+    },
+    {
+      "id": "M1-T3",
+      "milestone": "M1",
+      "description": "Specify honest data-source strategy options and recommendation-rule approach",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "artifact review",
+      "notes": "Limited live, hybrid cache, and timestamped seed-data options documented."
+    },
+    {
+      "id": "M1-T4",
+      "milestone": "M1",
+      "description": "Produce immutable feature list for later verification",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "artifact review",
+      "notes": "24 features defined."
+    },
+    {
+      "id": "M2-T1",
+      "milestone": "M2",
+      "description": "Build app shell, visual system, and normalized fare data layer",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "build + file inspection + smoke script",
+      "notes": "Static multi-page app shell, editorial design system, normalized route logic, and seeded SAN/LAX fare dataset implemented."
+    },
+    {
+      "id": "M2-T2",
+      "milestone": "M2",
+      "description": "Implement homepage with editorial hero and featured fare modules",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "browser review when served + static content inspection",
+      "notes": "Homepage now includes editorial hero, featured fares, quick filters, nearby-airport framing, and methodology teaser."
+    },
+    {
+      "id": "M3-T1",
+      "milestone": "M3",
+      "description": "Implement discovery page with filters, sorting, and scannable fare cards",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "tests + smoke script + browser review when served",
+      "notes": "Deals page includes budget, period, trip-length, and airport filters; cheapest, best-value, and soonest sorting; and empty state handling."
+    },
+    {
+      "id": "M3-T2",
+      "milestone": "M3",
+      "description": "Support SAN plus at least one nearby-airport comparison path",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "logic tests + detail/deals inspection",
+      "notes": "SAN remains the primary origin and LAX is available in filtering, comparison summaries, and detail tables."
+    },
+    {
+      "id": "M4-T1",
+      "milestone": "M4",
+      "description": "Implement destination detail pages with fare context and editorial framing",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "browser review when served + static content inspection",
+      "notes": "Detail page renders current fare spotlight, narrative framing, practical notes, and trust copy per destination."
+    },
+    {
+      "id": "M4-T2",
+      "milestone": "M4",
+      "description": "Add alternate date-window comparison, nearby-airport savings context, and explained recommendation labels",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "logic tests + detail inspection",
+      "notes": "Alternate date tables, airport comparison tables, and rule-based Book Now / Good Deal / Watch labels are implemented."
+    },
+    {
+      "id": "M4-T3",
+      "milestone": "M4",
+      "description": "Add methodology, freshness, coverage, and fallback/error disclosures",
+      "status": "done-unverified",
+      "verified": false,
+      "verification_method": "content inspection + smoke script",
+      "notes": "Methodology page and inline trust sections explain seeded data freshness, limited SAN/LAX coverage, and recommendation limitations."
+    },
+    {
+      "id": "M5-T1",
+      "milestone": "M5",
+      "description": "Deploy the prototype publicly and verify mobile usability on key routes",
+      "status": "blocked",
+      "verified": false,
+      "verification_method": "",
+      "notes": "Blocked by restricted environment. Static build in dist/ is ready for deployment, but this workspace cannot perform public hosting or local HTTP serving."
+    }
+  ],
+  "status_values": ["not-started", "in-progress", "blocked", "done-unverified", "done-verified", "abandoned"],
+  "rules": {
+    "do_not_remove_items": true,
+    "do_not_edit_descriptions_after_build_starts": true,
+    "verified_requires_qa_report_evidence": true,
+    "status_done_verified_requires_verifier_pass": true
+  }
+}

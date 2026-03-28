@@ -1,0 +1,349 @@
+{
+  "project": "san-diego-europe-getaway-prototype",
+  "last_updated": "2026-03-27",
+  "features": [
+    {
+      "id": "F1",
+      "category": "positioning",
+      "description": "Homepage above-the-fold clearly states that the product helps San Diego travelers find cheap Europe getaway trips.",
+      "verification_steps": [
+        "Open the homepage on a mobile viewport.",
+        "Confirm the hero or lead section references San Diego, Europe, and cheap/getaway value proposition within the first screen.",
+        "Confirm the copy is specific enough that a new user can understand the product without scrolling."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F2",
+      "category": "design",
+      "description": "The visual design presents a premium editorial feel using restrained typography, strong hierarchy, and non-generic layout patterns.",
+      "verification_steps": [
+        "Review homepage and deals pages in browser screenshots.",
+        "Confirm serif-forward or editorial headline treatment, generous spacing, and restrained color system are present.",
+        "Confirm the UI does not resemble a generic dashboard with bright gradients or cramped cards."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": "Design criterion requires browser evidence."
+    },
+    {
+      "id": "F3",
+      "category": "homepage",
+      "description": "Homepage surfaces a visible set of current or clearly timestamped fare opportunities from San Diego to Europe.",
+      "verification_steps": [
+        "Open homepage.",
+        "Confirm at least three fare opportunities or equivalent prominent deal cards are visible.",
+        "Confirm each displayed fare includes destination and price, plus a timestamp or freshness context on the page."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F4",
+      "category": "homepage",
+      "description": "Homepage includes a quick way to jump into browsing or filtering deals by season/month and/or budget.",
+      "verification_steps": [
+        "Open homepage.",
+        "Confirm there is an obvious CTA or inline control leading to the discovery experience.",
+        "Confirm at least one of month/season or budget can be set from the homepage."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F5",
+      "category": "discovery",
+      "description": "Deals/discovery page lists Europe fare options in a scannable card or list format optimized for mobile reading.",
+      "verification_steps": [
+        "Navigate to the deals/discovery page.",
+        "Confirm multiple results are shown in a repeatable format.",
+        "Confirm each result is readable without horizontal scrolling on a phone-sized viewport."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F6",
+      "category": "data",
+      "description": "Each fare card shows the core decision fields: destination, current price, departure airport, sample date range, and trip length or nights.",
+      "verification_steps": [
+        "Inspect at least two fare cards.",
+        "Confirm each includes destination, price, departure airport, date range, and duration/nights.",
+        "Confirm missing values are not silently omitted in a way that breaks comprehension."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F7",
+      "category": "filtering",
+      "description": "Users can filter or narrow fare options by budget.",
+      "verification_steps": [
+        "Open discovery filters.",
+        "Set a tighter budget threshold.",
+        "Confirm the results update and all visible results respect the chosen budget or an empty state appears."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F8",
+      "category": "filtering",
+      "description": "Users can filter or narrow fare options by month or season.",
+      "verification_steps": [
+        "Open discovery filters.",
+        "Change the month/season selection.",
+        "Confirm the results update to reflect the selected period or show a valid empty state."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F9",
+      "category": "filtering",
+      "description": "Users can filter or narrow fare options by trip length band appropriate to a getaway trip.",
+      "verification_steps": [
+        "Open discovery filters.",
+        "Select a trip-length band such as 6-7 nights or 8-9 nights.",
+        "Confirm returned results fit the selected band or a valid empty state appears."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F10",
+      "category": "airport-comparison",
+      "description": "The product supports San Diego as the primary origin and at least one nearby-airport comparison path.",
+      "verification_steps": [
+        "Inspect discovery filters or fare details.",
+        "Confirm SAN is present as a supported origin.",
+        "Confirm at least one nearby airport such as LAX is available in comparison or filter flows."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F11",
+      "category": "sorting",
+      "description": "Discovery results support at least one meaningful sort mode beyond default ordering.",
+      "verification_steps": [
+        "Inspect discovery controls.",
+        "Change sorting to another available option such as cheapest or best value.",
+        "Confirm result ordering changes or a visible sort state is updated."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F12",
+      "category": "destination-detail",
+      "description": "Each route card links to or opens a destination detail view for deeper evaluation.",
+      "verification_steps": [
+        "Select a fare card from the homepage or discovery page.",
+        "Confirm navigation to a dedicated detail view or route page occurs.",
+        "Confirm the destination shown matches the selected card."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F13",
+      "category": "destination-detail",
+      "description": "Destination detail view shows the current highlighted fare with enough context to evaluate the trip.",
+      "verification_steps": [
+        "Open a destination detail page.",
+        "Confirm the highlighted fare includes destination, price, airport, date range, and trip length.",
+        "Confirm the layout makes the current primary fare easy to identify."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F14",
+      "category": "date-comparison",
+      "description": "Destination detail view includes alternate date-window information that helps the user see cheaper or pricier nearby options.",
+      "verification_steps": [
+        "Open a destination detail page.",
+        "Find the alternate dates module.",
+        "Confirm at least two alternative date windows or a structured comparison is shown with price context."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F15",
+      "category": "airport-comparison",
+      "description": "Destination detail view includes nearby-airport comparison information showing whether another origin may be cheaper.",
+      "verification_steps": [
+        "Open a destination detail page.",
+        "Find the nearby-airport comparison module.",
+        "Confirm the page compares SAN with at least one nearby airport and provides price context."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F16",
+      "category": "recommendation",
+      "description": "Each primary fare includes a recommendation label such as Book Now, Good Deal, or Watch.",
+      "verification_steps": [
+        "Inspect homepage cards and a destination detail page.",
+        "Confirm recommendation labels are visibly attached to the fare or detail context.",
+        "Confirm labels are consistent rather than arbitrary decorative tags."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F17",
+      "category": "recommendation",
+      "description": "The product explains what its recommendation labels mean without claiming guaranteed fare prediction accuracy.",
+      "verification_steps": [
+        "Inspect methodology/disclosure content or inline rationale.",
+        "Confirm there is human-readable explanation for recommendation labels.",
+        "Confirm the explanation avoids overclaiming certainty or full predictive capability."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F18",
+      "category": "trust",
+      "description": "The UI displays data freshness information or clearly timestamps the fare data shown.",
+      "verification_steps": [
+        "Inspect homepage, discovery, and/or detail page.",
+        "Confirm freshness date/time or equivalent timestamp context is visible.",
+        "Confirm the freshness treatment is understandable to a normal user."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F19",
+      "category": "trust",
+      "description": "The product discloses coverage limitations so users are not misled into assuming full airline or Europe-wide completeness.",
+      "verification_steps": [
+        "Inspect methodology/about copy or inline disclosure.",
+        "Confirm there is explicit language describing the prototype's route/source limitations.",
+        "Confirm the language does not imply full market coverage unless actually supported."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F20",
+      "category": "content",
+      "description": "Destination detail pages include editorial context beyond raw fare data, such as a concise reason to go or travel framing.",
+      "verification_steps": [
+        "Open at least one destination detail page.",
+        "Confirm there is short editorial copy about the destination or trip framing.",
+        "Confirm the content feels curated rather than placeholder gibberish."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F21",
+      "category": "empty-state",
+      "description": "If filters produce no matches, the product shows a clear empty state rather than a broken or blank interface.",
+      "verification_steps": [
+        "Apply restrictive filters until no results should match, if possible.",
+        "Confirm the UI shows a deliberate no-results state.",
+        "Confirm the user is offered a way to relax filters or recover."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    },
+    {
+      "id": "F22",
+      "category": "resilience",
+      "description": "The prototype has an understandable fallback or message when fare data is unavailable or stale.",
+      "verification_steps": [
+        "Inspect UI states and implementation notes if a live source is used.",
+        "Confirm the app does not silently fail when data cannot be retrieved.",
+        "Confirm the user sees a truthful stale/unavailable-data message or fallback content."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": "May require a forced failure path during verification."
+    },
+    {
+      "id": "F23",
+      "category": "mobile",
+      "description": "Core pages are usable on a phone-sized viewport without layout breakage or required horizontal scrolling.",
+      "verification_steps": [
+        "Verify homepage, discovery page, and one detail page at a phone viewport.",
+        "Confirm text remains readable, controls remain tappable, and content fits the viewport.",
+        "Confirm there is no required horizontal scroll."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": "Requires browser QA."
+    },
+    {
+      "id": "F24",
+      "category": "deployment",
+      "description": "The prototype is deployed at a public URL that loads without authentication.",
+      "verification_steps": [
+        "Open the provided production URL in a clean browser session.",
+        "Confirm the site loads without local tooling or login.",
+        "Confirm key routes are reachable from the deployed environment."
+      ],
+      "passes": false,
+      "verified_by": "",
+      "verified_at": "",
+      "notes": ""
+    }
+  ],
+  "rules": {
+    "do_not_remove_features": true,
+    "do_not_edit_descriptions_after_build_starts": true,
+    "only_set_passes_true_after_verified_testing": true,
+    "passes_field_requires_browser_evidence_for_ui": true,
+    "use_json_not_markdown": "JSON prevents the model from drifting or rewriting requirements"
+  }
+}
